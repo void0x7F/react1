@@ -1,3 +1,5 @@
 main {
-    min-height: 76.4vh;
+    display:flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
 }

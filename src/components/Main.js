@@ -1,12 +1,21 @@
 import "./Main.css";
-import Number from "./Number.js";
+import Card from "./Card.js";
+//import Number from "./Number.js";
 
-function Main() {
+function Main(props) {
+    console.log(props.db);
     return(
         <main>
-            <h1>Introduction to React</h1>
+            {/*`<h1>Introduction to React</h1>
             <p>React - framework for creating Single Page Application</p>
-            <Number/>
+            <Number/>*/}
+            {
+                Object.keys(props.db).map(
+                    element => {
+                        return <Card key={element} person={props.db[element]}></Card>
+                    }
+                )
+            }
         </main>
     )
 }
